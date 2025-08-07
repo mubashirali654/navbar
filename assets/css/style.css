@@ -1,0 +1,91 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+nav{
+    height: 10vauto;
+    flex-basis: 100%;
+    background-color: rgb(160, 203, 203);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-evenly;
+}
+ul{
+    display: flex;
+     flex-wrap: wrap;
+  list-style-type: none;
+}
+li{
+    padding: 1rem;
+    box-sizing: border-box;
+    text-decoration: none;
+    color: blueviolet;
+}
+ul li a{
+    padding: 1rem;
+    box-sizing: border-box;
+    text-decoration: none;
+    color: brown;
+}
+ul li:hover{
+    color: rgb(86, 23, 163);
+    text-decoration: underline;
+    background-color: rgb(159, 159, 205);
+    border-radius: 30px;
+}
+.logo{
+font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+    font-size:2rem;
+}
+
+.main{
+    height: auto;
+    flex-basis: 100%;
+    justify-content: space-evenly;
+}
+.img{
+    height: 70vh;
+    flex-basis: 100%;
+    background-image: url(../media/191341.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.img h1{
+    text-align: center;
+    font-size: 3rem;
+    color: rgb(208, 35, 35);
+    padding: 1rem;
+}
+.img p{
+    text-align: center;
+    color: aliceblue;
+}
+.project{
+    height: auto;
+    flex-basis: 100%;
+    display: flex;
+     flex-wrap: wrap;
+    justify-content: space-evenly;
+    padding: 1rem;
+    box-sizing: border-box;
+}
+.p{
+    height: auto;
+    flex-basis: 20%;
+    background-color: rgb(236, 240, 243);
+    padding: 1rem;
+    box-sizing: border-box;
+    word-spacing: 0.5rem;
+}
+i{
+ padding: 1rem 5rem;
+ box-sizing: border-box;
+ font-size: 3rem ;
+}
